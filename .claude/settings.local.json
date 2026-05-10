@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\mu393\\\\Downloads\\\\race_rc_project\" -Recurse -Filter \"*.py\")",
+      "Bash(Select-Object FullName)",
+      "PowerShell(Get-Command py -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Command python -ErrorAction SilentlyContinue)",
+      "PowerShell($env:PATH = \"C:\\\\Users\\\\mu393\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312;C:\\\\Users\\\\mu393\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Scripts;\" + $env:PATH; where.exe python.exe 2>$null; py --version 2>$null)"
+    ]
+  }
+}

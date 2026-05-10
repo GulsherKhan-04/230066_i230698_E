@@ -1,0 +1,6 @@
+#!/home/psyco/race_rc_project-gulsher/race_rc_project-up-new/race_rc_project/.venv/bin/python
+import sys
+from jsonschema.cli import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())
